@@ -20,6 +20,7 @@ import com.example.frozenlab.cases.ex09Solucao
 import com.example.frozenlab.cases.ex10OnStop
 import com.example.frozenlab.cases.ex10Solucao
 import com.example.frozenlab.cases.ex11CpuDisputada
+import com.example.frozenlab.cases.ex11Solucao
 
 /**
  * Registro dos exercícios: cada tag do git acrescenta uma linha aqui (exercício ou solução).
@@ -47,5 +48,6 @@ object LabCases {
         addAll(ex10OnStop(lab))
         addAll(ex10Solucao(lab))
         addAll(ex11CpuDisputada(lab))
+        addAll(ex11Solucao(lab))
     }
 }
