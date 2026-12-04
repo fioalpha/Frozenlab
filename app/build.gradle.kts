@@ -1,6 +1,7 @@
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
+    alias(libs.plugins.baselineprofile)
 }
 
 android {
@@ -36,4 +37,8 @@ android {
 dependencies {
     implementation(libs.androidx.tracing.ktx)
     implementation(libs.androidx.recyclerview)
+    implementation(libs.androidx.profileinstaller)
+
+    // Perfil gerado pelo módulo :benchmark (./gradlew :app:generateBaselineProfile).
+    baselineProfile(project(":benchmark"))
 }

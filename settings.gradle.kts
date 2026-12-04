@@ -16,3 +16,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "FrozenLab"
 include(":app")
+include(":benchmark")
