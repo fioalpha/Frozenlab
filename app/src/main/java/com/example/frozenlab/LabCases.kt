@@ -8,6 +8,7 @@ import com.example.frozenlab.cases.ex03Solucao
 import com.example.frozenlab.cases.ex04Bitmaps
 import com.example.frozenlab.cases.ex04Solucao
 import com.example.frozenlab.cases.ex05Json
+import com.example.frozenlab.cases.ex05Solucao
 
 /**
  * Registro dos exercícios: cada tag do git acrescenta uma linha aqui (exercício ou solução).
@@ -23,5 +24,6 @@ object LabCases {
         addAll(ex04Bitmaps(lab))
         addAll(ex04Solucao(lab))
         addAll(ex05Json(lab))
+        addAll(ex05Solucao(lab))
     }
 }
