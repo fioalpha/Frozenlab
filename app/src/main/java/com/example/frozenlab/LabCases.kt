@@ -3,6 +3,7 @@ package com.example.frozenlab
 import com.example.frozenlab.cases.ex01Base
 import com.example.frozenlab.cases.ex02Solucao
 import com.example.frozenlab.cases.ex02TrabalhoOuEspera
+import com.example.frozenlab.cases.ex03QuemAcordou
 
 /**
  * Registro dos exercícios: cada tag do git acrescenta uma linha aqui (exercício ou solução).
@@ -13,5 +14,6 @@ object LabCases {
         addAll(ex01Base(lab))
         addAll(ex02TrabalhoOuEspera(lab))
         addAll(ex02Solucao(lab))
+        addAll(ex03QuemAcordou(lab))
     }
 }
