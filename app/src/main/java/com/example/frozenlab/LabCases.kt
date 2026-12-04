@@ -13,6 +13,7 @@ import com.example.frozenlab.cases.ex06Singleton
 import com.example.frozenlab.cases.ex06Solucao
 import com.example.frozenlab.cases.ex07Heap
 import com.example.frozenlab.cases.ex07Solucao
+import com.example.frozenlab.cases.ex08Solucao
 import com.example.frozenlab.cases.ex08TelaComplexa
 
 /**
@@ -35,5 +36,6 @@ object LabCases {
         addAll(ex07Heap(lab))
         addAll(ex07Solucao(lab))
         addAll(ex08TelaComplexa(lab))
+        addAll(ex08Solucao(lab))
     }
 }
