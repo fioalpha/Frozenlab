@@ -1,6 +1,7 @@
 package com.example.frozenlab
 
 import com.example.frozenlab.cases.ex01Base
+import com.example.frozenlab.cases.ex02Solucao
 import com.example.frozenlab.cases.ex02TrabalhoOuEspera
 
 /**
@@ -11,5 +12,6 @@ object LabCases {
     fun all(lab: FrozenLabActivity): List<LabCase> = buildList {
         addAll(ex01Base(lab))
         addAll(ex02TrabalhoOuEspera(lab))
+        addAll(ex02Solucao(lab))
     }
 }
