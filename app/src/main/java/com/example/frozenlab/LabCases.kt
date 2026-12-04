@@ -1,6 +1,7 @@
 package com.example.frozenlab
 
 import com.example.frozenlab.cases.ex01Base
+import com.example.frozenlab.cases.ex02TrabalhoOuEspera
 
 /**
  * Registro dos exercícios: cada tag do git acrescenta uma linha aqui (exercício ou solução).
@@ -9,5 +10,6 @@ import com.example.frozenlab.cases.ex01Base
 object LabCases {
     fun all(lab: FrozenLabActivity): List<LabCase> = buildList {
         addAll(ex01Base(lab))
+        addAll(ex02TrabalhoOuEspera(lab))
     }
 }
